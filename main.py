@@ -18,7 +18,7 @@ def main():
         f.write(data)
 
     os.chmod(file_path, 0o644)
-    print(len(ENTRY_TEXT))
+    print(str(len(ENTRY_TEXT)) + ' chars')
 
 if __name__ == "__main__":
     main()
